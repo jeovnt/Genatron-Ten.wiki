@@ -1,4 +1,5 @@
 Welcome to the Genatron-Ten wiki!
 
-The Clifford NNumbers, or Quaternioon Ratio's fro the main transformer output cores are: 456x10x7x6x5x3x2 .
-
+The Clifford Numbers, or Quaterinion Ratio's for the main output transformer cores are: 456x10x7x6x5x3x2. .
+The Clifford Numbers, or Quaterinion Ratio's for the main output capacitor dielectric are: 21x17x12x12x5x1x1.
+x
